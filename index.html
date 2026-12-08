@@ -9,19 +9,21 @@
 <meta property="og:image" content="receita-biscoito-natal-tia-gi.png">
 <title>Biscoitinho de Natal da Tia Gi</title>
 <meta name="description" content="Receita gratuita de biscoitinho de Natal para imprimir e fazer com as crianças.">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@700;800&family=Nunito:wght@500;700;800&display=swap" rel="stylesheet">
 <style>
+@font-face{font-family:"Lora";font-weight:400 700;font-display:swap;src:url("fontes/lora-latin-variable.woff2") format("woff2")}
+@font-face{font-family:"Nunito Sans";font-weight:400;font-display:swap;src:url("fontes/nunito-sans-latin-400-normal.woff2") format("woff2")}
+@font-face{font-family:"Nunito Sans";font-weight:600;font-display:swap;src:url("fontes/nunito-sans-latin-600-normal.woff2") format("woff2")}
+@font-face{font-family:"Nunito Sans";font-weight:700 800;font-display:swap;src:url("fontes/nunito-sans-latin-700-normal.woff2") format("woff2")}
 /* VOICE occasion: Christmas, children and families, warm and festive
    IDEA a recipe card from Tia Gi's kitchen, the same red frame with icing dots as the printed art
    PICTURE the printable A4 recipe itself, large, with its cookies
    COLOUR cream ground, Christmas red, cookie brown, holly green
-   TYPE Baloo 2 + Nunito
+   TYPE Lora + Nunito Sans (fontes do site Gisele Nóbrega)
    LAYOUT laptop: red band with title and buttons, then the A4 art left and the recipe text right; phone: title, art, buttons, text */
-:root{color-scheme:light;--bg:#FFF6E8;--ink:#3B2216;--red:#B8322E;--red-dk:#8E2420;--brown:#7A3B1D;--cookie:#C98446;--green:#1E7A45;--line:#E0B98A;--card:#fff}
+:root{color-scheme:light;--bg:#FCF7F0;--ink:#2D3A7A;--red:#8E2A5E;--red-dk:#6F1F49;--brown:#596088;--cookie:#C98446;--green:#2F8172;--line:#EADBCF;--card:#FFFCF8}
 *{box-sizing:border-box;min-width:0}
-body{background:var(--bg);color:var(--ink);font:17px/1.55 'Nunito','Segoe UI',Arial,sans-serif;overflow-x:clip;margin:0}
-h1,h2,.btn{font-family:'Baloo 2','Segoe UI Black','Segoe UI',Arial,sans-serif}
+body{background:var(--bg);color:var(--ink);font:17px/1.55 'Nunito Sans','Segoe UI',Arial,sans-serif;overflow-x:clip;margin:0}
+h1,h2{font-family:'Lora',Georgia,serif}
 .wrap{max-width:1180px;margin:0 auto}
 .band{padding-left:max(5vw,16px,env(safe-area-inset-left,0px));padding-right:max(5vw,16px,env(safe-area-inset-right,0px))}
 .topo{background:var(--red);color:#fff;margin-top:calc(-1*env(safe-area-inset-top,0px));padding-top:calc(env(safe-area-inset-top,0px) + 28px);padding-bottom:30px;position:relative}
@@ -29,37 +31,37 @@ h1,h2,.btn{font-family:'Baloo 2','Segoe UI Black','Segoe UI',Arial,sans-serif}
 .topo .wrap{display:flex;align-items:center;gap:22px;flex-wrap:wrap}
 .topo img{width:108px;height:108px;flex:none;background:#fff;border-radius:50%}
 .topo .txt{flex:1 1 300px}
-h1{margin:0;font-size:clamp(36px,6vw,52px);line-height:1.02;letter-spacing:-.01em;font-weight:800}
+h1{margin:0;font-size:clamp(36px,6vw,52px);line-height:1.06;font-weight:600}
 .topo p{margin:6px 0 0;font-size:18px;font-weight:700;max-width:40em}
 .btns{display:flex;flex-wrap:wrap;gap:10px;margin-top:16px}
-.btn{display:inline-flex;align-items:center;gap:8px;min-height:48px;padding:6px 22px 4px;border-radius:999px;font-size:19px;font-weight:800;text-decoration:none;border:3px solid #fff}
+.btn{display:inline-flex;align-items:center;gap:8px;min-height:48px;padding:8px 22px;border-radius:999px;font-size:18px;font-weight:700;text-decoration:none;border:3px solid #fff}
 .btn.cheio{background:#fff;color:var(--red-dk)}
 .btn.vazado{color:#fff}
 .btn:hover{transform:translateY(-1px)}
-.btn:focus-visible{outline:3px solid #F2C14E;outline-offset:3px}
+.btn:focus-visible{outline:3px solid #F2B35C;outline-offset:3px}
 .corpo{padding-block:clamp(24px,4vw,48px)}
 .grade{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(24px,4vw,48px);align-items:start}
 .arte{position:sticky;top:16px}
-.arte img{max-width:100%;display:block;width:100%;height:auto;border-radius:14px;box-shadow:0 2px 0 var(--line),0 10px 24px rgba(122,59,29,.16)}
+.arte img{max-width:100%;display:block;width:100%;height:auto;border-radius:14px;box-shadow:0 2px 0 var(--line),0 10px 24px rgba(45,58,122,.12)}
 .arte small{display:block;margin-top:10px;font-size:14px;color:var(--brown);text-align:center}
 .caixa{background:var(--card);border:3px solid var(--line);border-radius:20px;padding:30px 24px 20px;position:relative;margin-top:24px}
 .caixa:first-child{margin-top:18px}
-h2{position:absolute;top:-20px;left:20px;margin:0;background:var(--red);color:#fff;font-size:22px;line-height:1;padding:9px 20px 6px;border-radius:999px;font-weight:800}
+h2{position:absolute;top:-20px;left:20px;margin:0;background:var(--red);color:#fff;font-size:22px;line-height:1;padding:9px 20px 8px;border-radius:999px;font-weight:600}
 ul.ing{list-style:none;margin:0;padding:0;display:grid;gap:8px}
 ul.ing li{display:flex;gap:12px;align-items:center;font-size:19px;font-weight:700;line-height:1.25}
 ul.ing li::before{content:"";flex:none;width:26px;height:26px;border-radius:50%;background:radial-gradient(circle,#fff 0 52%,var(--cookie) 54%);box-shadow:0 0 0 2px #8A4A22}
 ul.ing b{color:var(--red)}
 ol.passos{list-style:none;margin:0;padding:0;counter-reset:p;display:grid;gap:14px}
 ol.passos li{display:flex;gap:14px;align-items:flex-start;font-size:18px;line-height:1.35}
-ol.passos li::before{counter-increment:p;content:counter(p);flex:none;width:38px;height:38px;border-radius:50%;background:var(--red);color:#fff;display:flex;align-items:center;justify-content:center;font:800 20px/1 'Baloo 2','Segoe UI Black',sans-serif;box-shadow:0 0 0 3px #fff,0 0 0 5px var(--red)}
+ol.passos li::before{counter-increment:p;content:counter(p);flex:none;width:38px;height:38px;border-radius:50%;background:var(--red);color:#fff;display:flex;align-items:center;justify-content:center;font:800 20px/1 'Lora',Georgia,serif;box-shadow:0 0 0 3px #fff,0 0 0 5px var(--red)}
 ol.passos li:nth-child(even)::before{background:var(--green);box-shadow:0 0 0 3px #fff,0 0 0 5px var(--green)}
 ol.passos b{color:var(--red)}
-.adulto{background:#FBE3D9;color:var(--red-dk);font-weight:800;border-radius:6px;padding:0 6px;white-space:nowrap}
+.adulto{background:#FDF1DC;color:var(--red-dk);font-weight:800;border-radius:6px;padding:0 6px;white-space:nowrap}
 .dicas{margin:0;padding-left:20px;font-size:16px}
 .dicas li{margin-bottom:6px}
 .nota{font-size:15px;color:var(--brown);margin:14px 0 0}
 .rodape{background:var(--red);color:#fff;text-align:center;padding-block:22px calc(22px + env(safe-area-inset-bottom,0px));font-size:15px}
-.rodape b{font-family:'Baloo 2','Segoe UI Black',sans-serif;font-size:19px;display:block}
+.rodape b{font-family:'Lora',Georgia,serif;font-size:19px;display:block}
 @media(max-width:820px){.grade{grid-template-columns:minmax(0,1fr)}.arte{position:static}}
 @media(max-width:520px){.topo .wrap{gap:14px}.topo img{width:84px;height:84px}.btn{flex:1 1 100%;justify-content:center}.caixa{padding:28px 16px 16px}}
 @media(prefers-reduced-motion:reduce){.btn:hover{transform:none}}

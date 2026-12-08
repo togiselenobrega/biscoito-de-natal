@@ -13,16 +13,16 @@
   </defs>
 
   <!-- selo: borda vermelha com pontinhos de glacê -->
-  <circle cx="300" cy="300" r="292" fill="#B8322E"/>
+  <circle cx="300" cy="300" r="292" fill="#8E2A5E"/>
   <circle cx="300" cy="300" r="277" fill="none" stroke="#FFFFFF" stroke-width="6" stroke-linecap="round" stroke-dasharray="0.1 15"/>
-  <circle cx="300" cy="300" r="262" fill="#FFF6E8"/>
-  <circle cx="300" cy="300" r="250" fill="none" stroke="#E7C9A0" stroke-width="3" stroke-dasharray="10 8"/>
+  <circle cx="300" cy="300" r="262" fill="#FCF7F0"/>
+  <circle cx="300" cy="300" r="250" fill="none" stroke="#EADBCF" stroke-width="3" stroke-dasharray="10 8"/>
 
   <!-- textos em arco -->
-  <text font-family="'Baloo 2','Segoe UI Black','Segoe UI','Trebuchet MS',Arial,sans-serif" font-weight="800" font-size="38" letter-spacing="3" fill="#7A3B1D">
+  <text font-family="'Lora',Georgia,serif" font-weight="700" font-size="38" letter-spacing="3" fill="#6F1F49">
     <textPath href="#arcoTopo" startOffset="50%" text-anchor="middle">OFICINA DE BISCOITOS</textPath>
   </text>
-  <text font-family="'Baloo 2','Segoe UI Black','Segoe UI','Trebuchet MS',Arial,sans-serif" font-weight="800" font-size="38" letter-spacing="4" fill="#7A3B1D">
+  <text font-family="'Lora',Georgia,serif" font-weight="700" font-size="38" letter-spacing="4" fill="#6F1F49">
     <textPath href="#arcoBase" startOffset="50%" text-anchor="middle">DE NATAL</textPath>
   </text>
 
@@ -32,12 +32,12 @@
 
   <!-- granulado -->
   <g>
-    <circle cx="170" cy="170" r="5" fill="#2E8B57"/>
-    <circle cx="432" cy="175" r="5" fill="#B8322E"/>
-    <circle cx="150" cy="235" r="4" fill="#B8322E"/>
-    <circle cx="452" cy="240" r="4" fill="#2E8B57"/>
-    <circle cx="180" cy="345" r="4" fill="#E7A83A"/>
-    <circle cx="420" cy="345" r="4" fill="#E7A83A"/>
+    <circle cx="170" cy="170" r="5" fill="#3F9A8B"/>
+    <circle cx="432" cy="175" r="5" fill="#8E2A5E"/>
+    <circle cx="150" cy="235" r="4" fill="#8E2A5E"/>
+    <circle cx="452" cy="240" r="4" fill="#3F9A8B"/>
+    <circle cx="180" cy="345" r="4" fill="#F2B35C"/>
+    <circle cx="420" cy="345" r="4" fill="#F2B35C"/>
   </g>
 
   <!-- biscoito de gengibre -->
@@ -77,34 +77,34 @@
     <circle cx="329" cy="198" r="8" fill="#EE8F86" opacity="0.75"/>
     <path d="M286,200 Q300,214 314,200" stroke="#3B2216" stroke-width="4.5" stroke-linecap="round" fill="none"/>
     <!-- laço -->
-    <path d="M300,236 L270,222 Q264,236 270,250 Z" fill="#B8322E"/>
-    <path d="M300,236 L330,222 Q336,236 330,250 Z" fill="#B8322E"/>
-    <circle cx="300" cy="236" r="8" fill="#8E2420"/>
+    <path d="M300,236 L270,222 Q264,236 270,250 Z" fill="#8E2A5E"/>
+    <path d="M300,236 L330,222 Q336,236 330,250 Z" fill="#8E2A5E"/>
+    <circle cx="300" cy="236" r="8" fill="#6F1F49"/>
     <!-- botões de bala -->
     <circle cx="300" cy="268" r="9" fill="#FFFFFF"/>
-    <circle cx="300" cy="268" r="6.5" fill="#2E8B57"/>
+    <circle cx="300" cy="268" r="6.5" fill="#3F9A8B"/>
     <circle cx="300" cy="296" r="9" fill="#FFFFFF"/>
-    <circle cx="300" cy="296" r="6.5" fill="#B8322E"/>
+    <circle cx="300" cy="296" r="6.5" fill="#8E2A5E"/>
   </g>
 
   <!-- fita com o nome -->
   <g>
-    <path d="M118,412 L62,412 L82,442 L62,472 L130,472 Z" fill="#8E2420"/>
-    <path d="M482,412 L538,412 L518,442 L538,472 L470,472 Z" fill="#8E2420"/>
-    <path d="M110,395 Q300,370 490,395 L490,455 Q300,430 110,455 Z" fill="#B8322E"/>
+    <path d="M118,412 L62,412 L82,442 L62,472 L130,472 Z" fill="#6F1F49"/>
+    <path d="M482,412 L538,412 L518,442 L538,472 L470,472 Z" fill="#6F1F49"/>
+    <path d="M110,395 Q300,370 490,395 L490,455 Q300,430 110,455 Z" fill="#8E2A5E"/>
     <path d="M118,402 Q300,378 482,402" stroke="#FFFFFF" stroke-width="2.5" stroke-dasharray="1 8" stroke-linecap="round" fill="none" opacity="0.8"/>
     <path d="M118,448 Q300,424 482,448" stroke="#FFFFFF" stroke-width="2.5" stroke-dasharray="1 8" stroke-linecap="round" fill="none" opacity="0.8"/>
-    <text font-family="'Baloo 2','Segoe UI Black','Segoe UI','Trebuchet MS',Arial,sans-serif" font-weight="800" fill="#FFFFFF">
+    <text font-family="'Lora',Georgia,serif" font-weight="700" fill="#FFFFFF">
       <textPath href="#linhaFita" startOffset="50%" text-anchor="middle"><tspan font-size="28" font-weight="700">com a </tspan><tspan font-size="50">Tia Gi</tspan></textPath>
     </text>
   </g>
 
   <!-- ramo de azevinho no topo da fita -->
   <g transform="translate(300,372)">
-    <path d="M0,0 C-14,-12 -34,-10 -44,-2 C-36,-2 -34,6 -26,6 C-24,12 -12,12 0,0 Z" fill="#2E8B57"/>
-    <path d="M0,0 C14,-12 34,-10 44,-2 C36,-2 34,6 26,6 C24,12 12,12 0,0 Z" fill="#2E8B57"/>
-    <circle cx="-7" cy="-4" r="7" fill="#B8322E"/>
-    <circle cx="7" cy="-4" r="7" fill="#B8322E"/>
-    <circle cx="0" cy="-12" r="7" fill="#B8322E"/>
+    <path d="M0,0 C-14,-12 -34,-10 -44,-2 C-36,-2 -34,6 -26,6 C-24,12 -12,12 0,0 Z" fill="#3F9A8B"/>
+    <path d="M0,0 C14,-12 34,-10 44,-2 C36,-2 34,6 26,6 C24,12 12,12 0,0 Z" fill="#3F9A8B"/>
+    <circle cx="-7" cy="-4" r="7" fill="#8E2A5E"/>
+    <circle cx="7" cy="-4" r="7" fill="#8E2A5E"/>
+    <circle cx="0" cy="-12" r="7" fill="#8E2A5E"/>
   </g>
 </svg>
