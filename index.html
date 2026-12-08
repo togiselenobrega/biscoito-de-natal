@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<link rel="icon" href="logo-tia-gi.svg" type="image/svg+xml">
+<meta property="og:title" content="Biscoitinho de Natal da Tia Gi">
+<meta property="og:description" content="Receita gratuita para imprimir e fazer com as crianças.">
+<meta property="og:image" content="receita-biscoito-natal-tia-gi.png">
+<title>Biscoitinho de Natal da Tia Gi</title>
+<meta name="description" content="Receita gratuita de biscoitinho de Natal para imprimir e fazer com as crianças.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@700;800&family=Nunito:wght@500;700;800&display=swap" rel="stylesheet">
+<style>
+/* VOICE occasion: Christmas, children and families, warm and festive
+   IDEA a recipe card from Tia Gi's kitchen, the same red frame with icing dots as the printed art
+   PICTURE the printable A4 recipe itself, large, with its cookies
+   COLOUR cream ground, Christmas red, cookie brown, holly green
+   TYPE Baloo 2 + Nunito
+   LAYOUT laptop: red band with title and buttons, then the A4 art left and the recipe text right; phone: title, art, buttons, text */
+:root{color-scheme:light;--bg:#FFF6E8;--ink:#3B2216;--red:#B8322E;--red-dk:#8E2420;--brown:#7A3B1D;--cookie:#C98446;--green:#1E7A45;--line:#E0B98A;--card:#fff}
+*{box-sizing:border-box;min-width:0}
+body{background:var(--bg);color:var(--ink);font:17px/1.55 'Nunito','Segoe UI',Arial,sans-serif;overflow-x:clip;margin:0}
+h1,h2,.btn{font-family:'Baloo 2','Segoe UI Black','Segoe UI',Arial,sans-serif}
+.wrap{max-width:1180px;margin:0 auto}
+.band{padding-left:max(5vw,16px,env(safe-area-inset-left,0px));padding-right:max(5vw,16px,env(safe-area-inset-right,0px))}
+.topo{background:var(--red);color:#fff;margin-top:calc(-1*env(safe-area-inset-top,0px));padding-top:calc(env(safe-area-inset-top,0px) + 28px);padding-bottom:30px;position:relative}
+.topo::after{content:"";position:absolute;left:0;right:0;bottom:10px;border-top:3px dotted #fff;opacity:.85}
+.topo .wrap{display:flex;align-items:center;gap:22px;flex-wrap:wrap}
+.topo img{width:108px;height:108px;flex:none;background:#fff;border-radius:50%}
+.topo .txt{flex:1 1 300px}
+h1{margin:0;font-size:clamp(36px,6vw,52px);line-height:1.02;letter-spacing:-.01em;font-weight:800}
+.topo p{margin:6px 0 0;font-size:18px;font-weight:700;max-width:40em}
+.btns{display:flex;flex-wrap:wrap;gap:10px;margin-top:16px}
+.btn{display:inline-flex;align-items:center;gap:8px;min-height:48px;padding:6px 22px 4px;border-radius:999px;font-size:19px;font-weight:800;text-decoration:none;border:3px solid #fff}
+.btn.cheio{background:#fff;color:var(--red-dk)}
+.btn.vazado{color:#fff}
+.btn:hover{transform:translateY(-1px)}
+.btn:focus-visible{outline:3px solid #F2C14E;outline-offset:3px}
+.corpo{padding-block:clamp(24px,4vw,48px)}
+.grade{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(24px,4vw,48px);align-items:start}
+.arte{position:sticky;top:16px}
+.arte img{max-width:100%;display:block;width:100%;border-radius:14px;box-shadow:0 2px 0 var(--line),0 10px 24px rgba(122,59,29,.16)}
+.arte small{display:block;margin-top:10px;font-size:14px;color:var(--brown);text-align:center}
+.caixa{background:var(--card);border:3px solid var(--line);border-radius:20px;padding:30px 24px 20px;position:relative;margin-top:24px}
+.caixa:first-child{margin-top:18px}
+h2{position:absolute;top:-20px;left:20px;margin:0;background:var(--red);color:#fff;font-size:22px;line-height:1;padding:9px 20px 6px;border-radius:999px;font-weight:800}
+ul.ing{list-style:none;margin:0;padding:0;display:grid;gap:8px}
+ul.ing li{display:flex;gap:12px;align-items:center;font-size:19px;font-weight:700;line-height:1.25}
+ul.ing li::before{content:"";flex:none;width:26px;height:26px;border-radius:50%;background:radial-gradient(circle,#fff 0 52%,var(--cookie) 54%);box-shadow:0 0 0 2px #8A4A22}
+ul.ing b{color:var(--red)}
+ol.passos{list-style:none;margin:0;padding:0;counter-reset:p;display:grid;gap:14px}
+ol.passos li{display:flex;gap:14px;align-items:flex-start;font-size:18px;line-height:1.35}
+ol.passos li::before{counter-increment:p;content:counter(p);flex:none;width:38px;height:38px;border-radius:50%;background:var(--red);color:#fff;display:flex;align-items:center;justify-content:center;font:800 20px/1 'Baloo 2','Segoe UI Black',sans-serif;box-shadow:0 0 0 3px #fff,0 0 0 5px var(--red)}
+ol.passos li:nth-child(even)::before{background:var(--green);box-shadow:0 0 0 3px #fff,0 0 0 5px var(--green)}
+ol.passos b{color:var(--red)}
+.adulto{background:#FBE3D9;color:var(--red-dk);font-weight:800;border-radius:6px;padding:0 6px;white-space:nowrap}
+.dicas{margin:0;padding-left:20px;font-size:16px}
+.dicas li{margin-bottom:6px}
+.nota{font-size:15px;color:var(--brown);margin:14px 0 0}
+.rodape{background:var(--red);color:#fff;text-align:center;padding-block:22px calc(22px + env(safe-area-inset-bottom,0px));font-size:15px}
+.rodape b{font-family:'Baloo 2','Segoe UI Black',sans-serif;font-size:19px;display:block}
+@media(max-width:820px){.grade{grid-template-columns:minmax(0,1fr)}.arte{position:static}}
+@media(max-width:520px){.topo .wrap{gap:14px}.topo img{width:84px;height:84px}.btn{flex:1 1 100%;justify-content:center}.caixa{padding:28px 16px 16px}}
+@media(prefers-reduced-motion:reduce){.btn:hover{transform:none}}
+</style>
+</head>
+<body>
+
+<header class="topo band">
+  <div class="wrap">
+    <img src="logo-tia-gi.svg" alt="Selo Oficina de Biscoitos de Natal com a Tia Gi">
+    <div class="txt">
+      <h1>Biscoitinho de Natal</h1>
+      <p>Receitinha da Tia Gi para imprimir e fazer com as crianças. É de graça, pode usar em casa ou no consultório.</p>
+      <div class="btns">
+        <a class="btn cheio" href="receita-biscoito-natal-tia-gi.pdf" target="_blank" rel="noopener">Abrir o PDF para imprimir</a>
+        <a class="btn vazado" href="receita-biscoito-natal-tia-gi.png" target="_blank" rel="noopener">Abrir a imagem</a>
+      </div>
+    </div>
+  </div>
+</header>
+
+<main class="corpo band">
+  <div class="wrap grade">
+    <figure class="arte" style="margin:0">
+      <img src="receita-biscoito-natal-tia-gi.png" alt="Arte da receita Biscoitinho de Natal em folha A4, com moldura vermelha, ingredientes, modo de preparo e biscoitos desenhados" width="1588" height="2246">
+      <small>Folha A4, pronta para imprimir, plastificar e deixar na cozinha.</small>
+    </figure>
+
+    <div>
+      <section class="caixa">
+        <h2>Ingredientes</h2>
+        <ul class="ing">
+          <li><span><b>1</b> xícara de farinha de trigo</span></li>
+          <li><span><b>1</b> ovo</span></li>
+          <li><span><b>2</b> colheres de sopa de manteiga</span></li>
+          <li><span><b>1</b> pitadinha de sal</span></li>
+          <li><span><b>¼</b> de xícara de açúcar</span></li>
+          <li><span><b>¼</b> de colher de chá de fermento químico</span></li>
+        </ul>
+      </section>
+
+      <section class="caixa">
+        <h2>Modo de preparo</h2>
+        <ol class="passos">
+          <li><span><b>Misture</b> a farinha, o açúcar, o sal e o fermento.</span></li>
+          <li><span><b>Junte</b> a manteiga e o ovo. <b>Amasse</b> até a massa ficar lisinha.</span></li>
+          <li><span><b>Abra</b> a massa com o rolo e <b>corte</b> com os cortadores.</span></li>
+          <li><span><b>Asse</b> a 180&nbsp;°C por 12 a 15&nbsp;minutos. <span class="adulto">Só o adulto!</span></span></li>
+          <li><span>Espere esfriar e <b>decore</b> com glacê e confeitos.</span></li>
+        </ol>
+      </section>
+
+      <section class="caixa">
+        <h2>Para imprimir</h2>
+        <ul class="dicas">
+          <li>Escolha tamanho real (100%) em vez de "ajustar à página".</li>
+          <li>Papel um pouco mais grosso (120 a 180&nbsp;g) fica mais firme.</li>
+          <li>Plastificada, a receita pode ficar na cozinha e aguenta as mãozinhas de farinha.</li>
+        </ul>
+        <p class="nota">Se a massa grudar nas mãos, acrescente farinha aos pouquinhos.</p>
+      </section>
+    </div>
+  </div>
+</main>
+
+<footer class="rodape band">
+  <b>Oficina de Biscoitos de Natal com a Tia Gi</b>
+  Uso pessoal, em casa ou no consultório. Não é permitido vender este material.
+</footer>
+</body>
+</html>

@@ -1,0 +1,110 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 600" width="50mm" height="50mm">
+  <title>Oficina de Biscoitos de Natal com a Tia Gi</title>
+  <defs>
+    <path id="arcoTopo" d="M 95,300 A 205 205 0 0 1 505,300"/>
+    <path id="arcoBase" d="M 70,300 A 230 230 0 0 0 530,300"/>
+    <path id="linhaFita" d="M 110,442 Q 300,418 490,442"/>
+    <g id="floco" stroke="#C98446" stroke-width="5" stroke-linecap="round" fill="none">
+      <line x1="0" y1="-20" x2="0" y2="20"/>
+      <line x1="-17" y1="-10" x2="17" y2="10"/>
+      <line x1="-17" y1="10" x2="17" y2="-10"/>
+      <path d="M -6,-14 L 0,-8 L 6,-14 M -6,14 L 0,8 L 6,14"/>
+    </g>
+  </defs>
+
+  <!-- selo: borda vermelha com pontinhos de glacê -->
+  <circle cx="300" cy="300" r="292" fill="#B8322E"/>
+  <circle cx="300" cy="300" r="277" fill="none" stroke="#FFFFFF" stroke-width="6" stroke-linecap="round" stroke-dasharray="0.1 15"/>
+  <circle cx="300" cy="300" r="262" fill="#FFF6E8"/>
+  <circle cx="300" cy="300" r="250" fill="none" stroke="#E7C9A0" stroke-width="3" stroke-dasharray="10 8"/>
+
+  <!-- textos em arco -->
+  <text font-family="'Baloo 2','Segoe UI Black','Segoe UI','Trebuchet MS',Arial,sans-serif" font-weight="800" font-size="38" letter-spacing="3" fill="#7A3B1D">
+    <textPath href="#arcoTopo" startOffset="50%" text-anchor="middle">OFICINA DE BISCOITOS</textPath>
+  </text>
+  <text font-family="'Baloo 2','Segoe UI Black','Segoe UI','Trebuchet MS',Arial,sans-serif" font-weight="800" font-size="38" letter-spacing="4" fill="#7A3B1D">
+    <textPath href="#arcoBase" startOffset="50%" text-anchor="middle">DE NATAL</textPath>
+  </text>
+
+  <!-- flocos nas laterais -->
+  <use href="#floco" x="92" y="305"/>
+  <use href="#floco" x="508" y="305"/>
+
+  <!-- granulado -->
+  <g>
+    <circle cx="170" cy="170" r="5" fill="#2E8B57"/>
+    <circle cx="432" cy="175" r="5" fill="#B8322E"/>
+    <circle cx="150" cy="235" r="4" fill="#B8322E"/>
+    <circle cx="452" cy="240" r="4" fill="#2E8B57"/>
+    <circle cx="180" cy="345" r="4" fill="#E7A83A"/>
+    <circle cx="420" cy="345" r="4" fill="#E7A83A"/>
+  </g>
+
+  <!-- biscoito de gengibre -->
+  <g transform="translate(0,-12)">
+    <!-- contorno -->
+    <g stroke="#8A4A22" stroke-linecap="round" fill="#8A4A22">
+      <line x1="255" y1="245" x2="205" y2="280" stroke-width="54"/>
+      <line x1="345" y1="245" x2="395" y2="280" stroke-width="54"/>
+      <line x1="275" y1="310" x2="255" y2="365" stroke-width="58"/>
+      <line x1="325" y1="310" x2="345" y2="365" stroke-width="58"/>
+      <ellipse cx="300" cy="275" rx="55" ry="62" stroke-width="10"/>
+      <circle cx="300" cy="185" r="50" stroke-width="10"/>
+    </g>
+    <!-- massa -->
+    <g stroke="#C98446" stroke-linecap="round" fill="#C98446">
+      <line x1="255" y1="245" x2="205" y2="280" stroke-width="44"/>
+      <line x1="345" y1="245" x2="395" y2="280" stroke-width="44"/>
+      <line x1="275" y1="310" x2="255" y2="365" stroke-width="48"/>
+      <line x1="325" y1="310" x2="345" y2="365" stroke-width="48"/>
+      <ellipse cx="300" cy="275" rx="55" ry="62" stroke="none"/>
+      <circle cx="300" cy="185" r="50" stroke="none"/>
+    </g>
+    <!-- glacê -->
+    <g stroke="#FFFFFF" stroke-width="5" stroke-linecap="round" stroke-linejoin="round" fill="none">
+      <path d="M208,257 L216,264 L211,271 L222,276 L217,283 L227,287"/>
+      <path d="M392,257 L384,264 L389,271 L378,276 L383,283 L373,287"/>
+      <path d="M238,352 l7,-6 l7,6 l7,-6 l7,6 l7,-6 l7,6"/>
+      <path d="M320,352 l7,-6 l7,6 l7,-6 l7,6 l7,-6 l7,6"/>
+      <path d="M268,150 Q300,128 332,150"/>
+    </g>
+    <!-- rosto -->
+    <circle cx="283" cy="180" r="6.5" fill="#3B2216"/>
+    <circle cx="317" cy="180" r="6.5" fill="#3B2216"/>
+    <circle cx="285" cy="178" r="2" fill="#FFFFFF"/>
+    <circle cx="319" cy="178" r="2" fill="#FFFFFF"/>
+    <circle cx="271" cy="198" r="8" fill="#EE8F86" opacity="0.75"/>
+    <circle cx="329" cy="198" r="8" fill="#EE8F86" opacity="0.75"/>
+    <path d="M286,200 Q300,214 314,200" stroke="#3B2216" stroke-width="4.5" stroke-linecap="round" fill="none"/>
+    <!-- laço -->
+    <path d="M300,236 L270,222 Q264,236 270,250 Z" fill="#B8322E"/>
+    <path d="M300,236 L330,222 Q336,236 330,250 Z" fill="#B8322E"/>
+    <circle cx="300" cy="236" r="8" fill="#8E2420"/>
+    <!-- botões de bala -->
+    <circle cx="300" cy="268" r="9" fill="#FFFFFF"/>
+    <circle cx="300" cy="268" r="6.5" fill="#2E8B57"/>
+    <circle cx="300" cy="296" r="9" fill="#FFFFFF"/>
+    <circle cx="300" cy="296" r="6.5" fill="#B8322E"/>
+  </g>
+
+  <!-- fita com o nome -->
+  <g>
+    <path d="M118,412 L62,412 L82,442 L62,472 L130,472 Z" fill="#8E2420"/>
+    <path d="M482,412 L538,412 L518,442 L538,472 L470,472 Z" fill="#8E2420"/>
+    <path d="M110,395 Q300,370 490,395 L490,455 Q300,430 110,455 Z" fill="#B8322E"/>
+    <path d="M118,402 Q300,378 482,402" stroke="#FFFFFF" stroke-width="2.5" stroke-dasharray="1 8" stroke-linecap="round" fill="none" opacity="0.8"/>
+    <path d="M118,448 Q300,424 482,448" stroke="#FFFFFF" stroke-width="2.5" stroke-dasharray="1 8" stroke-linecap="round" fill="none" opacity="0.8"/>
+    <text font-family="'Baloo 2','Segoe UI Black','Segoe UI','Trebuchet MS',Arial,sans-serif" font-weight="800" fill="#FFFFFF">
+      <textPath href="#linhaFita" startOffset="50%" text-anchor="middle"><tspan font-size="28" font-weight="700">com a </tspan><tspan font-size="50">Tia Gi</tspan></textPath>
+    </text>
+  </g>
+
+  <!-- ramo de azevinho no topo da fita -->
+  <g transform="translate(300,372)">
+    <path d="M0,0 C-14,-12 -34,-10 -44,-2 C-36,-2 -34,6 -26,6 C-24,12 -12,12 0,0 Z" fill="#2E8B57"/>
+    <path d="M0,0 C14,-12 34,-10 44,-2 C36,-2 34,6 26,6 C24,12 12,12 0,0 Z" fill="#2E8B57"/>
+    <circle cx="-7" cy="-4" r="7" fill="#B8322E"/>
+    <circle cx="7" cy="-4" r="7" fill="#B8322E"/>
+    <circle cx="0" cy="-12" r="7" fill="#B8322E"/>
+  </g>
+</svg>
